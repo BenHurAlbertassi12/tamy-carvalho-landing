@@ -23,7 +23,7 @@ function App() {
       color: "from-purple-400 to-pink-400"
     },
     {
-      title: "Massagem Relaxante",
+      title: "Massoterapia",
       description: "Reduz significativamente o stress e ansiedade, alivia tensões musculares e melhora a qualidade do sono.",
       icon: <Heart className="w-8 h-8" />,
       color: "from-rose-400 to-pink-400"
@@ -31,11 +31,12 @@ function App() {
   ]
 
   const massageTypes = [
-    "Massagem para pés e panturrilha",
-    "Massagem para pernas e costas", 
-    "Massagem corporal completa",
-    "SPA dos pés"
-  ]
+    'Massagem para pés e panturrilha',
+    'Massagem para pernas e costas',
+    'Massagem corporal completa',
+    'SPA dos pés',
+    'Deep Massagem',
+  ];
 
   const massageBenefits = [
     "Reduz significativamente o stress e ansiedade",
@@ -214,11 +215,11 @@ function App() {
             whileInView='animate'
             viewport={{ once: true }}>
             <h2 className='text-3xl md:text-4xl font-bold text-gray-800 mb-4'>
-              Massagem Relaxante
+              Massoterapia
             </h2>
             <p className='text-lg text-gray-600 max-w-3xl mx-auto'>
-              A massagem relaxante é importante pois reduz significativamente o
-              stress e a ansiedade, promovendo bem-estar mental e físico.
+              A massagem relaxante é importante pois reduz significativamente
+              o stress e a ansiedade, promovendo bem-estar mental e físico.
             </p>
           </motion.div>
 
@@ -409,12 +410,12 @@ function App() {
                         className='w-full border-pink-300 text-pink-600 hover:bg-pink-50'
                         onClick={() =>
                           window.open(
-                            'https://www.instagram.com/tammycarvalhooficial',
+                            'https://www.instagram.com/tamy_massoterapiaebeleza?igsh=cm0wcW96N2gwNWF1&utm_source=qr ',
                             '_blank'
                           )
                         }>
                         <Instagram className='w-5 h-5 mr-2' />
-                        @tammycarvalhooficial
+                        @tamy_massoterapiaebeleza
                       </Button>
                     </div>
                   </div>
@@ -432,18 +433,19 @@ function App() {
             © 2024 Tamy Carvalho. Todos os direitos reservados.
           </p>
           <p className='text-gray-400 text-sm mt-2'>
-            Manicure • Extensão de Cílios • Massagem Relaxante
+            Manicure • Extensão de Cílios • Massoterapeuta
           </p>
           <p className='text-gray-300'>Develop by</p>
           <a
             href='https://benhuralbertassi.vercel.app'
             target='_blank'
             rel='noopener noreferrer'>
-            <img
+            <p className='text-gray-400 text-sm mt-2'>BenHur Albertassi</p>
+            {/* <img
               className='img_logo'
               src='src/assets/logoBen.png'
               alt='Logo BenHur'
-            />
+            /> */}
           </a>
         </div>
       </footer>
